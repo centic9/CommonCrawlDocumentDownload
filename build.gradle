@@ -54,7 +54,7 @@ dependencies {
     implementation 'com.fasterxml.jackson.core:jackson-core:2.23.0'
 
     // for commoncrawl-source
-    implementation 'org.jsoup:jsoup:1.15.3'
+    implementation 'org.jsoup:jsoup:1.24.1'
 
     // for @Nullable
     implementation 'com.google.code.findbugs:jsr305:3.0.2'
